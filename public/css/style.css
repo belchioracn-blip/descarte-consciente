@@ -1,0 +1,427 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #26352d;
+    background-color: #f7faf7;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: #ffffff;
+    padding: 20px 0;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.cabecalho .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: #176b3a;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    font-size: 28px;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #34483b;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #1b8a4b;
+}
+
+/* APRESENTAÇÃO PRINCIPAL */
+
+.hero {
+    background: linear-gradient(120deg, #104b2c, #23834c);
+    color: white;
+    padding: 100px 0;
+}
+
+.hero-conteudo {
+    max-width: 700px;
+}
+
+.etiqueta {
+    color: #b8edc9;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #e0f2e6;
+    margin-bottom: 30px;
+}
+
+.hero-botoes {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.botao,
+.botao-secundario {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao {
+    background-color: #b9edc9;
+    color: #15552f;
+}
+
+.botao:hover {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.botao-secundario {
+    border: 1px solid white;
+    color: white;
+}
+
+.botao-secundario:hover {
+    background-color: white;
+    color: #15552f;
+}
+
+/* SEÇÕES */
+
+.sobre,
+.coleta,
+.descarte {
+    padding: 75px 0;
+}
+
+.sobre h2,
+.coleta h2,
+.descarte h2 {
+    font-size: 32px;
+    color: #176b3a;
+    margin-bottom: 15px;
+}
+
+.sobre > .container > p,
+.coleta > .container > p {
+    max-width: 750px;
+    color: #66746a;
+    margin-bottom: 30px;
+}
+
+/* CARTÕES */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #e4eee6;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #207444;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #68766d;
+}
+
+/* MAPA */
+
+.coleta {
+    background-color: #eaf4ec;
+}
+.mapa-oficial iframe {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border: 0;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+.fonte-mapa {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #66746a;
+}
+
+/* DESCARTE */
+
+.descarte ol {
+    padding-left: 25px;
+    margin-top: 25px;
+}
+
+.descarte li {
+    padding: 8px 0;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: #123d27;
+    color: #e0eee4;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.rodape p + p {
+    color: #b8d3c0;
+    font-size: 14px;
+}
+.sugestao {
+    padding: 75px 0;
+}
+
+.sugestao h2 {
+    font-size: 32px;
+    color: #176b3a;
+    margin-bottom: 15px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 600px;
+    margin-top: 25px;
+}
+
+.formulario label {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.formulario input {
+    padding: 12px;
+    border: 1px solid #c9dccd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.formulario .botao {
+    background-color: #176b3a;
+    color: white;
+    border: 0;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#mensagem-form {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #176b3a;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .cabecalho .container {
+        flex-direction: column;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre,
+    .coleta,
+    .descarte {
+        padding: 50px 0;
+    }
+
+    .sobre h2,
+    .coleta h2,
+    .descarte h2 {
+        font-size: 26px;
+    }
+}
+/* CARDS EXPANSÍVEIS */
+
+.cards {
+    align-items: start;
+}
+
+.card summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.card summary::-webkit-details-marker {
+    display: none;
+}
+
+.card summary::after {
+    content: "+ Saiba mais";
+    display: block;
+    margin-top: 16px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #176b3a;
+}
+
+.card[open] summary::after {
+    content: "− Mostrar menos";
+}
+
+.card .detalhe {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid #e4eee6;
+}
+
+.card summary:focus-visible {
+    outline: 2px solid #1b8a4b;
+    outline-offset: 4px;
+    border-radius: 6px;
+}
+/* FONTES OFICIAIS */
+
+.fontes {
+    padding: 75px 0;
+    background-color: #eaf4ec;
+}
+
+.fontes h2 {
+    font-size: 32px;
+    color: #176b3a;
+    margin-bottom: 15px;
+}
+
+.fontes > .container > p {
+    max-width: 750px;
+    color: #66746a;
+    margin-bottom: 30px;
+}
+
+.fontes-grupos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.fontes-grupo {
+    background-color: white;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #e4eee6;
+}
+
+.fontes-grupo h3 {
+    color: #207444;
+    margin-bottom: 12px;
+}
+
+.fontes-grupo ul {
+    list-style: none;
+}
+
+.fontes-grupo li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eef4ef;
+}
+
+.fontes-grupo li:last-child {
+    border-bottom: 0;
+}
+
+.fontes-grupo a {
+    color: #176b3a;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.fontes-grupo a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .fontes {
+        padding: 50px 0;
+    }
+
+    .fontes h2 {
+        font-size: 26px;
+    }
+
+    .fontes-grupos {
+        grid-template-columns: 1fr;
+    }
+}

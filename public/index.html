@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="referrer" content="origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Encontre pontos de coleta de lixo eletrônico e aprenda a descartar corretamente.">
+    <link rel="shortcut icon" href="fotos/images.png" type="image/x-icon">
+    <title>Descarte Consciente | Tecnologia e Meio Ambiente</title>
+
+    <!-- Leaflet desativado por enquanto (o mapa oficial está em iframe).
+         Para voltar a usar o mapa próprio, descomente esta linha, o script do Leaflet
+         e o app.js no final da página, e troque o bloco .mapa-oficial por <div id="mapa"></div>. -->
+    <!-- <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" /> -->
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container">
+            <a href="#" class="logo">
+                <span>♻</span> Descarte Consciente
+            </a>
+
+            <nav class="menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">O problema</a>
+                <a href="#coleta">Pontos de coleta</a>
+                <a href="#descarte">Como descartar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <div class="container">
+                <div class="hero-conteudo">
+                    <span class="etiqueta">TECNOLOGIA A FAVOR DO PLANETA</span>
+
+                    <h1>Seu eletrônico antigo pode ter um destino melhor.</h1>
+
+                    <p>
+                        Descubra onde descartar seus equipamentos eletrônicos
+                        corretamente e ajude a proteger o meio ambiente.
+                    </p>
+
+                    <div class="hero-botoes">
+                        <a href="#coleta" class="botao">Encontrar pontos de coleta</a>
+                        <a href="#sobre" class="botao-secundario">Saiba mais</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="cards">
+
+            <details class="card" name="problemas">
+                <summary>
+                    <h3>Contaminação do solo</h3>
+                    <p>O descarte inadequado pode liberar substâncias perigosas no ambiente.</p>
+                </summary>
+                <p class="detalhe">
+                    Equipamentos eletrônicos contêm metais pesados, como chumbo, mercúrio e cádmio,
+                    além de retardantes de chama. Quando vão parar em lixões ou terrenos baldios,
+                    a chuva e a degradação das carcaças podem liberar essas substâncias no solo,
+                    que fica contaminado e pode afetar plantas e animais. Esses elementos não
+                    desaparecem sozinhos: podem permanecer no ambiente por muito tempo e chegar
+                    à cadeia alimentar.
+                </p>
+            </details>
+
+            <details class="card" name="problemas">
+                <summary>
+                    <h3>Poluição da água</h3>
+                    <p>Contaminantes podem atingir águas superficiais e subterrâneas.</p>
+                </summary>
+                <p class="detalhe">
+                    Quando os resíduos eletrônicos ficam expostos à chuva, líquidos contaminados
+                    com metais pesados podem escorrer pelo solo, chegar a rios e nascentes e se
+                    infiltrar até os lençóis freáticos. A água contaminada prejudica peixes e
+                    outros seres vivos e pode comprometer fontes usadas para consumo, irrigação
+                    e criação de animais. Depois de contaminada, a água costuma ser difícil e
+                    cara de recuperar.
+                </p>
+            </details>
+
+            <details class="card" name="problemas">
+                <summary>
+                    <h3>Desperdício de recursos</h3>
+                    <p>Muitos componentes poderiam ser reaproveitados ou reciclados.</p>
+                </summary>
+                <p class="detalhe">
+                    Placas e componentes eletrônicos contêm materiais valiosos, como cobre,
+                    alumínio, ouro, prata e plásticos. Quando o aparelho vai para o lixo comum,
+                    esses materiais se perdem e a indústria precisa extrair mais matéria-prima
+                    da natureza, o que significa mais mineração, mais gasto de energia e mais
+                    impacto ambiental. Com a reciclagem, esses materiais voltam para a produção
+                    de novos produtos.
+                </p>
+            </details>
+
+            <details class="card" name="problemas">
+                <summary>
+                    <h3>Saúde das pessoas</h3>
+                    <p>A exposição a substâncias tóxicas dos eletrônicos pode causar problemas de saúde.</p>
+                </summary>
+                <p class="detalhe">
+                    Chumbo, mercúrio e cádmio, presentes em alguns equipamentos, são tóxicos para
+                    o ser humano. O risco aumenta quando os aparelhos são quebrados, desmontados
+                    sem proteção ou queimados, pois podem liberar poeira e fumaça com essas
+                    substâncias. Quem mais corre perigo são pessoas que trabalham com lixo sem
+                    equipamentos de proteção e comunidades que vivem perto de lixões. Por isso,
+                    nunca queime nem desmonte eletrônicos em casa: leve a um ponto de coleta.
+                </p>
+            </details>
+
+            <details class="card" name="problemas">
+                <summary>
+                    <h3>Pilhas e baterias</h3>
+                    <p>Exigem cuidado especial: podem vazar, esquentar e até pegar fogo.</p>
+                </summary>
+                <p class="detalhe">
+                    Pilhas e baterias contêm metais e substâncias químicas que, ao vazar,
+                    contaminam o solo e a água. As baterias de íon-lítio, comuns em celulares e
+                    notebooks, também podem esquentar, inchar e causar incêndio quando são
+                    amassadas, furadas ou danificadas. Por isso, nunca jogue pilhas e baterias
+                    no lixo comum nem tente abri-las. Guarde-as separadas, em local seco, e
+                    entregue em pontos que aceitem esse tipo de resíduo, confirmando antes as
+                    regras do local.
+                </p>
+            </details>
+            <details class="card" name="problemas">
+                <summary>
+                    <h3>Seus dados pessoais</h3>
+                    <p>Aparelhos antigos guardam fotos, senhas e documentos que precisam ser apagados.</p>
+                </summary>
+                <p class="detalhe">
+                    Celulares, computadores, tablets e HDs guardam muita informação pessoal:
+                    fotos, mensagens, documentos, senhas e contas logadas. Se o aparelho for
+                    descartado sem apagar esses dados, outra pessoa pode conseguir recuperá-los.
+                    Antes de descartar, faça backup do que quiser guardar, saia das suas contas
+                    e restaure o aparelho para as configurações de fábrica. Em computadores,
+                    vale usar uma ferramenta de apagamento seguro do disco. Se o equipamento
+                    nem liga e não dá para apagar os dados, entregue-o em um ponto de coleta
+                    oficial e confiável.
+                </p>
+            </details>
+
+        </div>
+
+        <section id="coleta" class="coleta">
+            <div class="container">
+                <h2>Encontre um ponto de coleta</h2>
+
+                <p>
+                    Consulte locais de recebimento de resíduos eletrônicos
+                    no Distrito Federal.
+                </p>
+
+                <div class="mapa-oficial">
+                    <iframe src="https://www.google.com/maps/d/embed?mid=1JIagg8X1tYyHUObzlOEZlp-UIFQ&ehbc=2E312F"
+                        title="Mapa dos pontos de entrega voluntária do DF" loading="lazy" allowfullscreen></iframe>
+                </div>
+
+                <p class="fonte-mapa">
+                    Mapa dos pontos de entrega voluntária do Distrito Federal.
+                    Confira as regras de cada ponto antes de ir, pois nem todos
+                    recebem todos os tipos de resíduo (pilhas, baterias e lâmpadas, por exemplo).
+                </p>
+            </div>
+        </section>
+        <section id="sugestao" class="sugestao">
+            <div class="container">
+                <h2>Conhece um ponto de coleta que não está no mapa?</h2>
+                <p>Envie a sugestão e ajude a manter as informações atualizadas.</p>
+
+                <form id="form-sugestao" class="formulario">
+                    <label for="nome">Seu nome (opcional)</label>
+                    <input type="text" id="nome" name="nome" maxlength="100">
+
+                    <label for="local">Nome do local</label>
+                    <input type="text" id="local" name="local" required maxlength="150">
+
+                    <label for="endereco">Endereço</label>
+                    <input type="text" id="endereco" name="endereco" required maxlength="200">
+
+                    <label for="tipos">O que o local recebe? (ex.: pilhas, computadores)</label>
+                    <input type="text" id="tipos" name="tipos" maxlength="200">
+
+                    <button type="submit" class="botao">Enviar sugestão</button>
+                    <p id="mensagem-form" role="status"></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="descarte" class="descarte">
+            <div class="container">
+                <h2>Como fazer o descarte correto?</h2>
+
+                <ol>
+                    <li>Separe os equipamentos eletrônicos sem uso.</li>
+                    <li>Não quebre nem queime os componentes.</li>
+                    <li>Proteja equipamentos com baterias danificadas e procure orientação especializada.</li>
+                    <li>Apague seus dados pessoais dos dispositivos, quando possível.</li>
+                    <li>Procure um ponto de recebimento adequado.</li>
+                </ol>
+            </div>
+        </section>
+        <section id="fontes" class="fontes">
+            <div class="container">
+                <h2>Fontes e links oficiais</h2>
+                <p>Consulte os órgãos responsáveis para confirmar informações e se aprofundar no tema.</p>
+
+                <div class="fontes-grupos">
+
+                    <div class="fontes-grupo">
+                        <h3>Governo do Distrito Federal</h3>
+                        <ul>
+                            <li><a href="https://www.agenciabrasilia.df.gov.br/w/distrito-federal-tem-126-pontos-para-descarte-de-residuos-eletroeletronicos"
+                                    target="_blank" rel="noopener">Agência Brasília: pontos de descarte de
+                                    eletroeletrônicos</a></li>
+                            <li><a href="https://www.sema.df.gov.br/" target="_blank" rel="noopener">Sema-DF: Secretaria
+                                    de Meio Ambiente</a></li>
+                            <li><a href="https://www.slu.df.gov.br/" target="_blank" rel="noopener">SLU-DF: Serviço de
+                                    Limpeza Urbana</a></li>
+                            <li><a href="https://www.dados.df.gov.br/" target="_blank" rel="noopener">Dados Abertos do
+                                    DF</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="fontes-grupo">
+                        <h3>Governo Federal</h3>
+                        <ul>
+                            <li><a href="https://planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10240.htm"
+                                    target="_blank" rel="noopener">Decreto nº 10.240/2020: logística reversa de
+                                    eletroeletrônicos</a></li>
+                            <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/Lei/L12305.htm"
+                                    target="_blank" rel="noopener">Lei nº 12.305/2010: Política Nacional de Resíduos
+                                    Sólidos</a></li>
+                            <li><a href="https://sinir.gov.br/logistica-reversa" target="_blank" rel="noopener">SINIR:
+                                    Logística reversa</a></li>
+                            <li><a href="https://www.gov.br/mma" target="_blank" rel="noopener">Ministério do Meio
+                                    Ambiente e Mudança do Clima</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>Descarte Consciente © 2026</p>
+            <p>Um projeto de educação ambiental e tecnologia.</p>
+        </div>
+    </footer>
+
+    <!-- Leaflet e app.js desativados enquanto o mapa oficial estiver em iframe.
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/app.js"></script>
+    -->
+    <script src="js/form.js"></script>
+</body>
+
+</html>
