@@ -4,6 +4,12 @@ Site de educação ambiental e orientação sobre o descarte correto de lixo ele
 
 Projeto extensionista do curso de Análise e Desenvolvimento de Sistemas (faculdade gran).
 
+## Acesse o site
+
+https://descarte-consciente.onrender.com
+
+> Observação: o site está hospedado em um plano gratuito, então o primeiro acesso depois de um período sem visitas pode levar cerca de um minuto para carregar. Se a página demorar, aguarde e atualize.
+
 ## Objetivo
 
 Ajudar as pessoas a descartarem equipamentos eletrônicos do jeito certo, reduzindo o impacto ambiental, por meio de três frentes:
@@ -18,7 +24,8 @@ Também há uma seção com links oficiais do Governo do Distrito Federal e do G
 
 - HTML, CSS e JavaScript (front-end)
 - Node.js e Express (servidor e rotas da API)
-- Armazenamento das sugestões em arquivo JSON
+- PostgreSQL (Supabase) para guardar as sugestões
+- Hospedagem no Render
 - Mapa oficial dos pontos de coleta incorporado por iframe (Google Meu Mapas)
 
 ## Estrutura do projeto
@@ -26,7 +33,9 @@ Também há uma seção com links oficiais do Governo do Distrito Federal e do G
 ```
 descarte_consciente/
 ├── server.js              # servidor Express
+├── db.js                  # conexão com o banco PostgreSQL
 ├── package.json
+├── README.md
 ├── routes/
 │   ├── pontos.js          # rota GET /api/pontos
 │   └── sugestoes.js       # rota POST /api/sugestoes
@@ -40,32 +49,30 @@ descarte_consciente/
         └── form.js        # envio do formulário de sugestão
 ```
 
-## Como rodar
+## Como rodar localmente
 
-Requisito: [Node.js](https://nodejs.org) instalado.
+Requisitos: [Node.js](https://nodejs.org) instalado e um banco PostgreSQL (por exemplo, um projeto gratuito no Supabase).
 
 ```
 git clone https://github.com/belchioracn-blip/descarte-consciente.git
 cd descarte-consciente
 npm install
+```
+
+Crie um arquivo `.env` na raiz do projeto, seguindo o modelo do `.env.example`:
+
+```
+DATABASE_URL=postgresql://usuario:senha@host:5432/banco
+```
+
+Depois, inicie o servidor:
+
+```
 npm run dev
 ```
 
-Depois, abra `http://localhost:3000` no navegador.
-
-As sugestões enviadas pelo formulário são salvas em `data/sugestoes.json`, arquivo criado automaticamente no primeiro envio.
+Abra `http://localhost:3000` no navegador. A tabela `sugestoes` é criada automaticamente na primeira execução. Sem a `DATABASE_URL`, o site abre normalmente, mas o formulário de sugestão não consegue gravar.
 
 ## Limitações conhecidas
 
-- O armazenamento em arquivo JSON funciona apenas localmente. Para uso online, o próximo passo é conectar um banco de dados.
-- Os pontos de coleta exibidos vêm do mapa oficial do GDF; é preciso confirmar com cada ponto quais resíduos ele aceita.
-
-## Fontes
-
-- Agência Brasília, Sema-DF, SLU-DF e Dados Abertos do DF
-- Decreto nº 10.240/2020 e Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos)
-- SINIR e Ministério do Meio Ambiente e Mudança do Clima
-
-## Autor
-
-Belchior alves da costa Neto
+- As sugestões enviadas ficam
