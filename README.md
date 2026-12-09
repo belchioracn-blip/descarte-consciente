@@ -75,4 +75,15 @@ Abra `http://localhost:3000` no navegador. A tabela `sugestoes` é criada automa
 
 ## Limitações conhecidas
 
-- As sugestões enviadas ficam
+- As sugestões enviadas ficam guardadas no banco, mas ainda não há painel para revisá-las e aprová-las; hoje a consulta é feita direto no painel do banco de dados.
+- Os pontos de coleta exibidos vêm do mapa oficial do GDF; é preciso confirmar com cada ponto quais resíduos ele aceita.
+
+## Fontes
+
+- Agência Brasília, Sema-DF, SLU-DF e Dados Abertos do DF
+- Decreto nº 10.240/2020 e Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos)
+- SINIR e Ministério do Meio Ambiente e Mudança do Clima
+
+## Autor
+
+Belchior alves da costa Neto
